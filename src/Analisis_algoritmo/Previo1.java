@@ -16,38 +16,40 @@ public class Previo1 {
     public static void main(String[] args) {
         //char vectorFizzBuzz[] = leerCodigoFizz();
         //imprimirVector(vectorFizzBuzz);
-        
+
         char vectorFizzBuzz2[] = leerCodigoFizz();
         //getNumeroFizzBuzzz(vectorFizzBuzz2);
         System.out.println("El código fizzBuzz es:" + getNumeroFizzBuzzz(vectorFizzBuzz2));
-        
+
     }
 
+    /*
+
+NO VALIDO TRABAJAR CON REEMPLAZOS
+     */
     private static long getNumeroFizzBuzzz(char[] vectorFizzBuzz2) {
         String str = "";
         for (char dato1 : vectorFizzBuzz2) {
-			str+= dato1;
-                        
-		}
+            str += dato1;
+
+        }
         //System.out.println("LA  CADENA "+str);
-        
-        String str1=str;
+
+        String str1 = str;
         String str2;
-        str2=str1.replaceAll("fizz","3");
-        System.out.println("La cadena queda si contiene un FIZZ queda "+str2);
-        
-        String str3=str;
+        str2 = str1.replaceAll("fizz", "3");
+        System.out.println("La cadena queda si contiene un FIZZ queda " + str2);
+
+        String str3 = str;
         String str4;
-        str4=str1.replaceAll("buzz","6");
-        System.out.println("La cadena queda si contiene un BUZZ queda "+str4);
-        
-        String str5=str;
+        str4 = str1.replaceAll("buzz", "6");
+        System.out.println("La cadena queda si contiene un BUZZ queda " + str4);
+
+        String str5 = str;
         String str6;
-        str6=str5.replaceAll("fizzbuzz","15");
-        System.out.println("La cadena queda si contiene un FIZZBUZZ queda"+str6);
-        
-        
-		
+        str6 = str5.replaceAll("fizzbuzz", "15");
+        System.out.println("La cadena queda si contiene un FIZZBUZZ queda" + str6);
+
         return 0;
     }
 
@@ -55,7 +57,8 @@ public class Previo1 {
      * **************************************************************
      */
     /**
-     * *******************METODOS DE AYUDA PARA LECUTURA DE DATOS*******************************************
+     * *******************METODOS DE AYUDA PARA LECUTURA DE
+     * DATOS*******************************************
      */
     /**
      * *******************NO DEBEN SER MODIFICADOS******************
